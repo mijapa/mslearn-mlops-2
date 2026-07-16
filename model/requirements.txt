@@ -1,4 +1,4 @@
-mlflow==1.30.0
+mlflow==3.11.1
 azureml-contrib-services
 azureml-ai-monitoring==1.0.0
 cloudpickle==2.2.0
